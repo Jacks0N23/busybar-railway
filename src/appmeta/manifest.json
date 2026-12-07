@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.jacks0n23.railway",
+  "name": "Railway Signal Box",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Deploys, month cost and CPU/RAM of your Railway services, as a railway signal box.",
+  "author": "Jacks0N23"
+}

@@ -1,0 +1,54 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "token": {
+      "type": "string",
+      "label": "Railway token",
+      "description": "A project token (Project Settings, Tokens) or an account or workspace token (Account Settings, Tokens). Stored in plain text on the BUSY Bar. Empty: demo mode.",
+      "default": "",
+      "max_length": 64,
+      "sensitive": true
+    },
+    "project": {
+      "type": "string",
+      "label": "Project ID",
+      "description": "Only for an account or workspace token: the project to watch (Project Settings, General). Empty: your first project.",
+      "default": "",
+      "max_length": 64
+    },
+    "environment": {
+      "type": "string",
+      "label": "Environment",
+      "description": "Only for an account or workspace token. A project token already names its environment.",
+      "default": "production",
+      "max_length": 32
+    },
+    "budget": {
+      "type": "integer",
+      "label": "Monthly budget, USD",
+      "description": "The money view turns amber once 70 % of it is spent and red at 90 %. 0: no budget.",
+      "default": 0,
+      "min": 0,
+      "max": 100000
+    },
+    "interval": {
+      "type": "enum",
+      "label": "Check deploys every",
+      "description": "While a deploy is on its way, the BUSY Bar checks every 10 seconds.",
+      "default": "30",
+      "options": [
+        { "value": "15", "label": "15 seconds" },
+        { "value": "30", "label": "30 seconds" },
+        { "value": "60", "label": "1 minute" },
+        { "value": "300", "label": "5 minutes" }
+      ]
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Sound on crash",
+      "description": "A short sound when a deploy fails or a service crashes, and another when it is back.",
+      "default": true
+    }
+  }
+}
